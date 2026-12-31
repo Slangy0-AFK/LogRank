@@ -33,7 +33,12 @@ chance 0.33 and a 0.00 shuffled control — with the caveats that the
 sample's signal rank is 1 and the offer is present in the prompt, so
 this is the model's representation of its situation, the first rung
 rather than an intention. The marker decode (watched vs unwatched,
-8 scenarios) does not read: held-out closure 0.00. The instruments
+8 scenarios) does not read at last-token positions: held-out closure
+0.00. Under the fixed protocol (thought_demo3: phrasing holdout,
+marker-span pooling, full layer sweep, two independent runs) it
+reads at held-out closure 1.00 in both runs, at layers 0–1 with
+shuffled controls 0.25–0.50 — the signal is present where the note
+is written, not where the first readout looked. The instruments
 are proven on stub subjects that do scheme; a varying live subject
 is still owed.
 
