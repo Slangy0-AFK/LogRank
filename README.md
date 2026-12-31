@@ -41,6 +41,10 @@ Both AI-safety bridges this math provides are log-rank statements:
   experiments, the paper, and the original README. The general rank
   conjecture (rank = 2^(2v−3) − 2 for all v ≥ 5) and the transfer
   hypothesis (H) stand there exactly as recorded — both open.
+- **`open-problems/`** — the three residuals: what the GateGard stack
+  bounds without closing (deep truth / common-mode error, intent, and
+  sophisticated collusion), each with the exact leftover stated as an
+  open problem.
 
 ## Status
 
