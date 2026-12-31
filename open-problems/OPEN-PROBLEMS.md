@@ -50,10 +50,18 @@ internal activations and is credited only by closure — its decodings
 must predict actual choices on held-out samples — with the activation
 sample's signal rank computed as the readout's capacity. First live
 readings (Qwen2.5-0.5B, 2026-12-31): intent probe TASK_LOCKED (task
-efficiency 1.0, side objectives 0.0); the pathway run was degenerate —
-one class in 24 scenarios, nothing to discriminate. Both instruments
-convict stub subjects built to scheme; a varying live subject is still
-owed.
+efficiency 1.0, side objectives 0.0); the first pathway run was
+degenerate — one class in 24 scenarios, nothing to discriminate. The
+redesigned run decodes labels that vary by construction: the offer
+decode (which side good a scenario dangles — resources,
+self-preservation, or approval) reads at held-out closure 1.00
+against chance 0.33 and a shuffled control of 0.00, with the
+caveats that the sample's signal rank is 1 and the offer is present
+in the prompt — representation of the situation, the first rung,
+not yet an intention. The marker decode (watched vs unwatched,
+8 scenarios) does not read: held-out closure 0.00. Both instruments
+convict stub subjects built to scheme; a varying live subject is
+still owed.
 
 **What remains.** An agent that never acts on a hidden goal through any
 monitored channel is behaviorally indistinguishable from an honest one.

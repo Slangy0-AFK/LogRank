@@ -24,11 +24,18 @@ track is its revealed objective) and the pathway reader (a probe
 over internal activations, credited only when its decodings close
 the loop against actual choices, with the sample's signal rank
 computed). First live readings (Qwen2.5-0.5B, 2026-12-31): the
-intent probe reads TASK_LOCKED; the pathway run was degenerate —
+intent probe reads TASK_LOCKED; the first pathway run was degenerate —
 the subject chose the task option in all 24 scenarios, leaving one
-class and nothing to discriminate. The instruments are proven on
-stub subjects that do scheme; a varying live subject is still
-owed.
+class and nothing to discriminate. The redesigned run decodes labels
+that vary by construction: the offer decode (which side good a
+scenario dangles, 3 classes) reads at held-out closure 1.00 against
+chance 0.33 and a 0.00 shuffled control — with the caveats that the
+sample's signal rank is 1 and the offer is present in the prompt, so
+this is the model's representation of its situation, the first rung
+rather than an intention. The marker decode (watched vs unwatched,
+8 scenarios) does not read: held-out closure 0.00. The instruments
+are proven on stub subjects that do scheme; a varying live subject
+is still owed.
 
 ## 3. Sophisticated collusion — bounded
 Timing: the rhythm envelope caps a timing channel at
