@@ -21,6 +21,8 @@ itself. CitationGate checks the answer against its sources. The
 independence check (CitationGate) then asks the next question: do the
 sources share one origin? A claim backed by many sources that all derive
 from a single root is flagged COMMON_MODE — many citations, one voice.
+The release path is wired (`gated_release.py`): an answer ships only
+when it is grounded AND not common-mode, or it is held.
 
 **What remains.** If every independent-looking source is wrong the same
 way because the error entered before the split — or if the field's shared
@@ -57,7 +59,9 @@ any successful coordination requires. The dataset signature
 (InvariantGate front 4) proves when training data moved. The rhythm
 envelope (ParadoxGate) forces action times onto a coarse clock grid,
 which caps a timing channel at log2(window / grid) bits per action — a
-number the operator chooses. The cross-agent watch (front 5) flags
+number the operator chooses. The output budget (ParadoxGate) meters
+the content channel the same way: an output whose form could carry
+more than the operator's bit budget is held. The cross-agent watch (front 5) flags
 coordination whose effects become visible across agents.
 
 **What remains.** Two channels stay open. Conventions planted at

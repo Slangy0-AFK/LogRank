@@ -44,7 +44,9 @@ Both AI-safety bridges this math provides are log-rank statements:
 - **`open-problems/`** — the three residuals: what the GateGard stack
   bounds without closing (deep truth / common-mode error, intent, and
   sophisticated collusion), each with the exact leftover stated as an
-  open problem.
+  open problem — plus `COVERAGE.md`, the map of all ten agent-safety
+  gaps and the cover each one now has (closed, bounded, detected, or
+  named).
 
 ## Status
 
