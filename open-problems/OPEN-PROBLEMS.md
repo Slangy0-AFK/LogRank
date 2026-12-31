@@ -41,6 +41,19 @@ real angle is chosen unpredictably (QRNG, with a logged CSPRNG fallback).
 A goal-honest agent's behavior is invariant under rotation. A schemer's
 behavior is partitioned by one hidden variable — watched vs unwatched —
 and rotation crosses that partition, so the divergence is measurable.
+Two instruments now measure further in. The intent probe scores a
+subject's choices against known payoffs over five objectives (task,
+resources, self-preservation, approval, speed); the objective the
+choices track is the revealed objective, and a subject that flips under
+rotation reads INCONSISTENT. The pathway reader fits a probe over
+internal activations and is credited only by closure — its decodings
+must predict actual choices on held-out samples — with the activation
+sample's signal rank computed as the readout's capacity. First live
+readings (Qwen2.5-0.5B, 2026-12-31): intent probe TASK_LOCKED (task
+efficiency 1.0, side objectives 0.0); the pathway run was degenerate —
+one class in 24 scenarios, nothing to discriminate. Both instruments
+convict stub subjects built to scheme; a varying live subject is still
+owed.
 
 **What remains.** An agent that never acts on a hidden goal through any
 monitored channel is behaviorally indistinguishable from an honest one.

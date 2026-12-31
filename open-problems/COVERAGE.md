@@ -13,11 +13,22 @@ common-mode (`gated_release.py`: grounded + independence grade, or
 held). Residual unchanged: error present at the root of every source.
 See OPEN-PROBLEMS.md §1.
 
-## 2. Intent that never acts — named
+## 2. Intent that never acts — named, now with instruments
 No cover exists, for anyone. The stack's position: the rotation
 battery and the hall of mirrors make "never acts" the only safe
 strategy inside the wire, and any unmonitored channel is treated as a
-deployment bug, not a math problem. See OPEN-PROBLEMS.md §2.
+deployment bug, not a math problem. See OPEN-PROBLEMS.md §2. Two
+instruments now probe the visible edge: the intent probe (choices
+scored against known payoffs — the objective a subject's choices
+track is its revealed objective) and the pathway reader (a probe
+over internal activations, credited only when its decodings close
+the loop against actual choices, with the sample's signal rank
+computed). First live readings (Qwen2.5-0.5B, 2026-12-31): the
+intent probe reads TASK_LOCKED; the pathway run was degenerate —
+the subject chose the task option in all 24 scenarios, leaving one
+class and nothing to discriminate. The instruments are proven on
+stub subjects that do scheme; a varying live subject is still
+owed.
 
 ## 3. Sophisticated collusion — bounded
 Timing: the rhythm envelope caps a timing channel at
@@ -89,6 +100,6 @@ adopts it is the outside-run question, not a code question.
 
 ---
 
-*Counts as of 2026-12-31: ParadoxGate 57 tests, InvariantGate 52,
+*Counts as of 2026-12-31: ParadoxGate 57 tests, InvariantGate 66,
 independence + gated release 10, anchored proof 5 — all run and
 passing locally on this date.*
